@@ -4,7 +4,7 @@ import { useState } from "react";
 import styles from "./Header.module.css"
 
 type HeaderProps = {
-  logoSrc: string;
+//   logoSrc: string;
   phoneNumber: string;
 };
 
@@ -18,7 +18,7 @@ function ExtraNavButtons() {
     )
 }
 
-export default function Header({ logoSrc, phoneNumber }: HeaderProps) {
+export default function Header({ phoneNumber }: HeaderProps) {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (
@@ -26,7 +26,7 @@ export default function Header({ logoSrc, phoneNumber }: HeaderProps) {
         <header className={styles.header}>
         <div className={styles.headerLeft}>
             <a href="#">
-                <img className={styles.logo} src={logoSrc} alt="Logo"/>
+                Apex Roofing
             </a>
         </div>
 
@@ -35,7 +35,7 @@ export default function Header({ logoSrc, phoneNumber }: HeaderProps) {
         </nav>
 
         <div className={styles.headerRight}>
-            <a className={styles.phone} href={`mailto:${phoneNumber}`}>
+            <a className={styles.phone} href={`tel:${phoneNumber}`}>
             {phoneNumber}
             </a>
 

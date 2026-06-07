@@ -29,7 +29,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Header logoSrc="/next.svg" phoneNumber="1234567890"></Header>
+        <Header phoneNumber="1234567890"></Header>
         {children}
         </body>
     </html>

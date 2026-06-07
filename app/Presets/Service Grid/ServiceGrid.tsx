@@ -2,7 +2,7 @@
 
 import React from "react";
 import styles from "./ServiceGrid.module.css";
-import { Gauge, Search, Smartphone } from "lucide-react";
+import { Droplets, House, Zap } from "lucide-react";
 
 // 1. Define the TypeScript type for a single Service Item
 type ServiceItemProps = {
@@ -42,22 +42,22 @@ export default function ServiceGrid() {
         
         {/* Column 1 */} 
         <ServiceCard 
-          icon={<Smartphone color="#0f172a" size={40}></Smartphone>}
-          title="Mobile-First Engineering" 
-          description="Over 70% of local service searches happen on smartphones. We build custom-coded layouts optimized specifically to look stunning and catch leads on smaller mobile screens."          link="/services/web-dev"
+          icon={<Zap color="#0f172a" size={40}/>}
+          title="Emergency Roof Repairs" 
+          description="Leaky roof? Structural damage? We dispatch local crews fast to secure your home before minor leaks turn into expensive disasters." 
         />
 
         {/* Column 2 */}
         <ServiceCard 
-          icon={<Gauge color="#0f172a" size={40}></Gauge>}
-          title="Blistering Load Speeds" 
-          description="Slow templates cost you money. Hosted on lightning-fast edge networks, our sites load in milliseconds, meaning frustrated homeowners don't click away to your competitors."        />
+          icon={<House color="#0f172a" size={40}/>}
+          title="Complete Roof Replacements" 
+          description="Premium asphalt shingles and metal roofing engineered to handle tough Canadian winters. Built to last, backed by a 10-year workmanship warranty."/>
 
         {/* Column 3 */}
         <ServiceCard 
-          icon={<Search color="#0f172a" size={40}></Search>} 
-          title="Local SEO Foundation" 
-          description="No overpriced monthly marketing fees. We engineer clean headings, custom metadata, and structural local schema code directly into your site so Google indexes your business accurately."        />
+          icon={<Droplets color="#0f172a" size={40}/>} 
+          title="Soffit, Fascia, & Eavestroughing" 
+          description="Protect your home’s foundation with seamless gutter installations and heavy-duty aluminum fascia profiling."/>
 
       </div>
     </section>

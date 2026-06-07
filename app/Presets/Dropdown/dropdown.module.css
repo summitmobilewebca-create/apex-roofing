@@ -1,0 +1,94 @@
+.dropdownContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%; /* Spans full width of its form container */
+  max-width: 300px; /* Adjust as needed for your layout */
+  font-family: inherit;
+}
+
+.dropdownLabel {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333333; /* Match your header text color */
+}
+
+.dropdownTriggerBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 10px 14px;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dropdownTriggerBox:focus, 
+.dropdownTriggerBox:hover {
+  outline: none;
+  border-color: #0070f3; /* Adjust to match your theme color */
+}
+
+.placeholder {
+  color: #888888;
+}
+
+.selectedValue {
+  color: #111111;
+}
+
+.arrow {
+  font-size: 0.65rem;
+  color: #666666;
+  transition: transform 0.2s ease;
+}
+
+.arrowOpen {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0.5rem 0;
+  margin: 0.25rem 0 0 0;
+  list-style: none;
+  z-index: 100;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.dropdownItem button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0.6rem 14px;
+  color: #333333;
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.dropdownItem button:hover {
+  background-color: #f5f5f5;
+}
+
+.dropdownItem button.activeItem {
+  background-color: #e6f0fa;
+  color: #0070f3;
+  font-weight: 500;
+}
+

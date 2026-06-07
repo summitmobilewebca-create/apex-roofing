@@ -3,6 +3,8 @@
 :root {
   /* Background Colors */
   --bg-pure-white: #ffffff;
+  --primary-color: #cca218; 
+
   --bg-emerald-badge: #c06f23; /* Tailwind's bg-emerald-50 */
   --bg-secondary-badge: #c06f23; /* Tailwind's bg-emerald-50 */
 
@@ -10,8 +12,8 @@
   --text-main-charcoal: #0f172a; /* Tailwind's text-slate-900 */
   --text-muted-gray: #475569;     /* Tailwind's text-slate-600 */
   --text-primary-accent: #2563eb; /* Tailwind's text-blue-600 */
-  --text-emerald-badge: #f4d778;  /* Tailwind's text-emerald-600 */
-  --text-secondary-badge: #f4d778;  /* Tailwind's text-emerald-600 */
+  --text-emerald-badge: #000000;  /* Tailwind's text-emerald-600 */
+  --text-secondary-badge: #ffd447;  /* Tailwind's text-emerald-600 */
 
   /* Interactive / Component Colors */
   --bg-button-primary: #2563eb;   /* Tailwind's bg-blue-600 */

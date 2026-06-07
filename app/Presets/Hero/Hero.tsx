@@ -8,9 +8,12 @@ type HeroProps = {
   title: string;
   subtitle: string;
   backgroundImage: string;
+
+  button: boolean;
+  buttonLink: string;
 };
 
-export default function Hero({ title, subtitle, backgroundImage }: HeroProps) {
+export default function Hero({ title, subtitle, backgroundImage, button = false, buttonLink = "" }: HeroProps) {
   return (
     <section className={styles.hero}>
       <Image
@@ -27,7 +30,6 @@ export default function Hero({ title, subtitle, backgroundImage }: HeroProps) {
         <h1 className={styles.title}>{title}</h1>
         <p className={styles.subtitle}>{subtitle}</p>
       </div>
-      <ContactForm></ContactForm>
     </section>
   );
 }

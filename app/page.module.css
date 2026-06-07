@@ -1,0 +1,39 @@
+.heroContactContainer {
+  display: flex;
+  flex-direction: column; /* Mobile first: Stacked vertically */
+  min-height: 100vh;      /* Keep everything filling the viewport */
+  width: 100%;
+}
+
+/* Target the components inside the container for mobile rendering */
+.heroContactContainer > :nth-child(1) {
+  /* order: 1; Move Hero below the form on mobile */
+  flex: 1;
+}
+
+.heroContactContainer > :nth-child(2) {
+  /* order: 2; Move Contact Form to the top on mobile */
+  flex: 1;
+}
+
+/* Desktop Styles (Typically 768px or 1024px and up) */
+@media (min-width: 992px) {
+  .heroContactContainer {
+    flex-direction: row; /* Side-by-side layout */
+    align-items: stretch;
+    min-height: 100vh;       /* Enforce strict above-the-fold height */
+    overflow: hidden;
+  }
+
+  .heroContactContainer > :nth-child(1) {
+    order: 1;          /* Restore normal order for desktop */
+    flex: 1.5;         /* Give the Hero slightly more breathing room width-wise */
+    height: 100%;
+  }
+
+  .heroContactContainer > :nth-child(2) {
+    order: 2;          /* Restore normal order for desktop */
+    flex: 0.5;         /* Give the Form a fixed-feeling proportional width */
+    height: 100%;
+  }
+}
