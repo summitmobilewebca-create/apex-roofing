@@ -66,9 +66,9 @@ export default function Home() {
         <ContactForm
           // Headers
           sectionTitle="Emergency? We Got You"
-          sectionSubheading="If you have an emergency, indicate so below and we will call you back within 5 minutes. No matter the problem."
+          sectionSubheading="If you have an emergency, select it under service and we will call you back within 5 minutes. No matter the problem."
           formTitle="Get an Estimate in 60 Seconds"
-          formSubheading="Provide accurate information to receive an instant call."
+          formSubheading="Provide your details below to lock in your priority callback."
           
           // Separate Top State Management
           fields={topFormFieldsConfig}
@@ -106,7 +106,7 @@ export default function Home() {
           sectionTitle="Ready to Protect Your Home?"
           sectionSubheading="Drop your information below, and a local roofing specialist will call you back within 10 minutes to schedule your inspection."
           formTitle=""
-          formSubheading="If there is an emergency we recommend using the form at the top of the page."
+          formSubheading="Emergency? Please use our rapid response form at the top of the page."
           
           // Separate Bottom State Management
           fields={bottomFormFieldsConfig}
