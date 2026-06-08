@@ -46,19 +46,6 @@
   color: black;
   font-weight: 600;
 }
-@media (max-width: 400) {
-  .headerLeft {
-    display: none;
-  }
-}
-
-@media (max-width: 550) {
-  .phone {
-    font-weight: 500;
-    font-size: small;
-  }
-}
-
 
 /* HAMBURGER hidden on desktop */
 .hamburger {
